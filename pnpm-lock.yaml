@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       projen:
-        specifier: ^0.105.16
-        version: 0.105.16(constructs@10.8.1)
+        specifier: ^0.105.19
+        version: 0.105.19(constructs@10.8.1)
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -2447,8 +2447,8 @@ packages:
     resolution: {integrity: sha512-byhRAPguVKMQIj4kjJwJ5lAskVhfuiSdiYl/aLTWpgkGEmic2jYhJh1yE9ih8Ox44Xg9ccCT11/S6QrzSJuNrg==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  projen@0.105.16:
-    resolution: {integrity: sha512-NJy0fxAuE75pGIw44IGX+X0wxL24t0j0c2dLgDFWGfGjGZZmL/dbdwe2guSJr1+EZpgulRb62trTb0PQ5tIU+g==}
+  projen@0.105.19:
+    resolution: {integrity: sha512-AOGl3i//kOrKLhqm15veHuAPLjO8QWMHY/PURqF64dFeXF1ZhDWaImTmiOfxVFgq6MLZmo111VJe+HHALSOkTA==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -5754,7 +5754,7 @@ snapshots:
       '@jest/schemas': 30.5.0
       ansi-styles: 5.2.0
 
-  projen@0.105.16(constructs@10.8.1):
+  projen@0.105.19(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
