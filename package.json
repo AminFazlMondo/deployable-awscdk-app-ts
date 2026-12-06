@@ -48,7 +48,7 @@
     "commit-and-tag-version": "^13",
     "constructs": "^10.8.1",
     "eslint": "^9",
-    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import": "^2.32.0",
     "fs-extra": "^11.4.1",
     "jest": "^30.5.2",
@@ -58,7 +58,7 @@
     "jsii-docgen": "^10.5.0",
     "jsii-pacmak": "^1.143.0",
     "jsii-rosetta": "~6.0.0",
-    "projen": "^0.105.19",
+    "projen": "^0.105.24",
     "ts-jest": "^29.4.15",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3",
@@ -66,10 +66,10 @@
   },
   "peerDependencies": {
     "constructs": "^10.8.1",
-    "projen": "^0.105.19"
+    "projen": "^0.105.24"
   },
   "dependencies": {
-    "projen": "^0.105.19",
+    "projen": "^0.105.24",
     "semver": "^7.8.6"
   },
   "bundledDependencies": [
