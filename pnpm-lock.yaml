@@ -62,19 +62,19 @@ importers:
         version: 17.0.0
       jsii:
         specifier: ~6.0.0
-        version: 6.0.25
+        version: 6.0.26
       jsii-diff:
         specifier: ^1.143.0
         version: 1.143.0
       jsii-docgen:
         specifier: ^10.5.0
-        version: 10.13.6(jsii-rosetta@6.0.28)
+        version: 10.13.6(jsii-rosetta@6.0.29)
       jsii-pacmak:
         specifier: ^1.143.0
-        version: 1.143.0(jsii-rosetta@6.0.28)
+        version: 1.143.0(jsii-rosetta@6.0.29)
       jsii-rosetta:
         specifier: ~6.0.0
-        version: 6.0.28
+        version: 6.0.29
       ts-jest:
         specifier: ^29.4.15
         version: 29.4.15(@babel/core@7.29.0)(@jest/transform@30.5.2)(@jest/types@30.5.1)(babel-jest@30.5.2(@babel/core@7.29.0))(jest-util@30.5.1)(jest@30.5.2(@types/node@20.19.43)(ts-node@10.9.2(@types/node@20.19.43)(typescript@5.9.3)))(typescript@5.9.3)
@@ -1997,13 +1997,13 @@ packages:
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-rosetta@6.0.28:
-    resolution: {integrity: sha512-C3m7OzCyzVL1hyJ+0C01PO5qL3USoTOlU6g70w4RoGji1jEmqn66IDME9JQYg/YNEMgHO2pbYumJFdOAXLN00g==}
+  jsii-rosetta@6.0.29:
+    resolution: {integrity: sha512-1fKXRAMdSTeMHyk0zBU/mbK0Gc+0RU0vmElFR0/SekHrPCTBmgHOcFOzFopM+lSiipLDqvOmIw6niAnAF0PHDA==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
 
-  jsii@6.0.25:
-    resolution: {integrity: sha512-wkpb5ZIWpw4GhmEqEsDSQfkGBkTcJSF0Uy4zP8oNInww1UfPlSlNCdGQfA1pPtlBW1FHbUyAhyzh41r5R0NYJw==}
+  jsii@6.0.26:
+    resolution: {integrity: sha512-BLRCNsHH0ndmOVbGXkgH/ps1j5tb8DVtFCYU8PCihPul5JRh9PZqylADZfiDqdD0ncIwq0lPtg/EzwdZf7wjHg==}
     engines: {node: '>= 20.16.0'}
     hasBin: true
 
@@ -5168,19 +5168,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.13.6(jsii-rosetta@6.0.28):
+  jsii-docgen@10.13.6(jsii-rosetta@6.0.29):
     dependencies:
       '@jsii/spec': 1.143.0
       case: 1.6.3
       fast-glob: 3.3.3
       fs-extra: 10.1.0
       jsii-reflect: 1.143.0
-      jsii-rosetta: 6.0.28
+      jsii-rosetta: 6.0.29
       json-stream-stringify: 3.1.7
       semver: 7.8.6
       yargs: 16.2.2
 
-  jsii-pacmak@1.143.0(jsii-rosetta@6.0.28):
+  jsii-pacmak@1.143.0(jsii-rosetta@6.0.29):
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5190,7 +5190,7 @@ snapshots:
       escape-string-regexp: 4.0.0
       fs-extra: 10.1.0
       jsii-reflect: 1.143.0
-      jsii-rosetta: 6.0.28
+      jsii-rosetta: 6.0.29
       semver: 7.8.6
       spdx-license-list: 6.12.0
       xmlbuilder: 15.1.1
@@ -5205,7 +5205,7 @@ snapshots:
       oo-ascii-tree: 1.143.0
       yargs: 17.7.3
 
-  jsii-rosetta@6.0.28:
+  jsii-rosetta@6.0.29:
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5213,7 +5213,7 @@ snapshots:
       chalk: 4.1.2
       commonmark: 0.31.2
       fast-glob: 3.3.3
-      jsii: 6.0.25
+      jsii: 6.0.26
       semver: 7.8.6
       semver-intersect: 1.5.0
       stream-json: 3.9.0
@@ -5223,7 +5223,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii@6.0.25:
+  jsii@6.0.26:
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0

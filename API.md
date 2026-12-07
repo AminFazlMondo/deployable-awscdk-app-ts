@@ -5038,14 +5038,14 @@ The names of the jobs that the annotation job depends on.
 ##### `getAssumeAwsRoleStepForEnvironment` <a name="getAssumeAwsRoleStepForEnvironment" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getAssumeAwsRoleStepForEnvironment"></a>
 
 ```typescript
-public getAssumeAwsRoleStepForEnvironment(assumeRoleFlag: string | boolean, accessKeyIdSecretName: string, secretAccessKeySecretName: string, region: string, roleToAssume: string, assumeRoleDurationSeconds?: string | number): JobStep
+public getAssumeAwsRoleStepForEnvironment(assumeRoleFlag: boolean | string, accessKeyIdSecretName: string, secretAccessKeySecretName: string, region: string, roleToAssume: string, assumeRoleDurationSeconds?: number | string): JobStep
 ```
 
 Step to assume an AWS role for a specific environment.
 
 ###### `assumeRoleFlag`<sup>Required</sup> <a name="assumeRoleFlag" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getAssumeAwsRoleStepForEnvironment.parameter.assumeRoleFlag"></a>
 
-- *Type:* string | boolean
+- *Type:* boolean | string
 
 Whether to assume a role, can be a boolean or a string for matrix strategy.
 
@@ -5085,7 +5085,7 @@ The role to assume.
 
 ###### `assumeRoleDurationSeconds`<sup>Optional</sup> <a name="assumeRoleDurationSeconds" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getAssumeAwsRoleStepForEnvironment.parameter.assumeRoleDurationSeconds"></a>
 
-- *Type:* string | number
+- *Type:* number | string
 
 The duration for assuming the role.
 
@@ -5206,14 +5206,14 @@ The name of the environment variable to set with the environment name, if any.
 ##### `getPostDeploymentStepForEnvironment` <a name="getPostDeploymentStepForEnvironment" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getPostDeploymentStepForEnvironment"></a>
 
 ```typescript
-public getPostDeploymentStepForEnvironment(hasPostDeployTaskFlag: string | boolean, postDeploymentScript: string): JobStep
+public getPostDeploymentStepForEnvironment(hasPostDeployTaskFlag: boolean | string, postDeploymentScript: string): JobStep
 ```
 
 Get the post-deployment step for a specific environment.
 
 ###### `hasPostDeployTaskFlag`<sup>Required</sup> <a name="hasPostDeployTaskFlag" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getPostDeploymentStepForEnvironment.parameter.hasPostDeployTaskFlag"></a>
 
-- *Type:* string | boolean
+- *Type:* boolean | string
 
 Whether the post-deployment task should be run.
 
@@ -5230,14 +5230,14 @@ The script to run.
 ##### `getPreDeploymentStepForEnvironment` <a name="getPreDeploymentStepForEnvironment" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getPreDeploymentStepForEnvironment"></a>
 
 ```typescript
-public getPreDeploymentStepForEnvironment(hasPreDeployTaskFlag: string | boolean, preDeploymentScript: string): JobStep
+public getPreDeploymentStepForEnvironment(hasPreDeployTaskFlag: boolean | string, preDeploymentScript: string): JobStep
 ```
 
 Get the pre-deployment step for a specific environment.
 
 ###### `hasPreDeployTaskFlag`<sup>Required</sup> <a name="hasPreDeployTaskFlag" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getPreDeploymentStepForEnvironment.parameter.hasPreDeployTaskFlag"></a>
 
-- *Type:* string | boolean
+- *Type:* boolean | string
 
 Whether the pre-deployment task should be run.
 
@@ -5254,7 +5254,7 @@ The script to run.
 ##### `getRunScriptStep` <a name="getRunScriptStep" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getRunScriptStep"></a>
 
 ```typescript
-public getRunScriptStep(scriptName: string, stepName: string, hasScriptFlag: string | boolean): JobStep
+public getRunScriptStep(scriptName: string, stepName: string, hasScriptFlag: boolean | string): JobStep
 ```
 
 Get the step to run a specific script.
@@ -5277,7 +5277,7 @@ The name of the step in the workflow.
 
 ###### `hasScriptFlag`<sup>Required</sup> <a name="hasScriptFlag" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getRunScriptStep.parameter.hasScriptFlag"></a>
 
-- *Type:* string | boolean
+- *Type:* boolean | string
 
 Whether the script should be run.
 
@@ -5286,14 +5286,14 @@ Whether the script should be run.
 ##### `getSetupAwsCredentialsInEnvironmentForEnvironment` <a name="getSetupAwsCredentialsInEnvironmentForEnvironment" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getSetupAwsCredentialsInEnvironmentForEnvironment"></a>
 
 ```typescript
-public getSetupAwsCredentialsInEnvironmentForEnvironment(assumeRoleFlag: string | boolean, accessKeyIdSecretName: string, secretAccessKeySecretName: string, region: string): JobStep
+public getSetupAwsCredentialsInEnvironmentForEnvironment(assumeRoleFlag: boolean | string, accessKeyIdSecretName: string, secretAccessKeySecretName: string, region: string): JobStep
 ```
 
 Step to setup AWS credentials in the environment for a specific environment.
 
 ###### `assumeRoleFlag`<sup>Required</sup> <a name="assumeRoleFlag" id="deployable-awscdk-app-ts.DeployableAwsCdkTypeScriptAppStepsFactory.getSetupAwsCredentialsInEnvironmentForEnvironment.parameter.assumeRoleFlag"></a>
 
-- *Type:* string | boolean
+- *Type:* boolean | string
 
 Whether to assume a role, can be a boolean or a string for matrix strategy.
 
