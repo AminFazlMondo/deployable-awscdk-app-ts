@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       projen:
-        specifier: ^0.105.25
-        version: 0.105.25(constructs@10.8.1)
+        specifier: ^0.105.26
+        version: 0.105.26(constructs@10.8.1)
       semver:
         specifier: ^7.8.6
         version: 7.8.6
@@ -68,7 +68,7 @@ importers:
         version: 1.143.0
       jsii-docgen:
         specifier: ^10.5.0
-        version: 10.13.6(jsii-rosetta@6.0.29)
+        version: 10.13.7(jsii-rosetta@6.0.29)
       jsii-pacmak:
         specifier: ^1.143.0
         version: 1.143.0(jsii-rosetta@6.0.29)
@@ -1979,8 +1979,8 @@ packages:
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-docgen@10.13.6:
-    resolution: {integrity: sha512-0Qe7mnbkD7wp4kxzqMeWZ/a5pzuf73YMgctmB3EobQH5J1HlQLc4G/SQGDiQBfVpDVZDfHMTRvwC0Ty1YpElIw==}
+  jsii-docgen@10.13.7:
+    resolution: {integrity: sha512-w+j20eJoi8d8AQ1Bv75bh+6imUFgoXbTJ1S3zenIkr6Del1glpMSmb8eMWCwRtholuMq+3AgK8eM+K8a+uyqSQ==}
     hasBin: true
     peerDependencies:
       jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0
@@ -2324,8 +2324,8 @@ packages:
     resolution: {integrity: sha512-byhRAPguVKMQIj4kjJwJ5lAskVhfuiSdiYl/aLTWpgkGEmic2jYhJh1yE9ih8Ox44Xg9ccCT11/S6QrzSJuNrg==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  projen@0.105.25:
-    resolution: {integrity: sha512-RzXlOGIh7wp8FBwnhMCtL8nJkfImOAvn5hY6pE6x27GLu/Aa5Zb1WfghYEPXmeuWpQPC54d2pPcKwEwBT68ubw==}
+  projen@0.105.26:
+    resolution: {integrity: sha512-deB3JdXfXEIvh0ExWX3R5e6GThbiQWXgVCW4D7PDTujD88EOfK5GR+88GFiDGXxK7PJq1BS49tx5QhFdLVMB7g==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -5168,7 +5168,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.13.6(jsii-rosetta@6.0.29):
+  jsii-docgen@10.13.7(jsii-rosetta@6.0.29):
     dependencies:
       '@jsii/spec': 1.143.0
       case: 1.6.3
@@ -5536,7 +5536,7 @@ snapshots:
       '@jest/schemas': 30.5.0
       ansi-styles: 5.2.0
 
-  projen@0.105.25(constructs@10.8.1):
+  projen@0.105.26(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
