@@ -80,7 +80,7 @@ exports[`DeployableAwsCdkTypeScriptAppStepsFactory diffAnnotationJobs Should gen
       },
       {
         "name": "Setup Node.js",
-        "uses": "actions/setup-node@v7.1.0",
+        "uses": "actions/setup-node@v7.2.0",
         "with": {
           "node-version": "20.0.0",
           "package-manager-cache": false,
@@ -193,7 +193,7 @@ echo "" >> diff-output/diff-\${environment}.md",
       },
       {
         "name": "Setup Node.js",
-        "uses": "actions/setup-node@v7.1.0",
+        "uses": "actions/setup-node@v7.2.0",
         "with": {
           "node-version": "20.0.0",
           "package-manager-cache": false,
@@ -350,7 +350,7 @@ exports[`DeployableAwsCdkTypeScriptAppStepsFactory diffAnnotationJobs Should gen
       },
       {
         "name": "Setup Node.js",
-        "uses": "actions/setup-node@v7.1.0",
+        "uses": "actions/setup-node@v7.2.0",
         "with": {
           "node-version": "20.0.0",
           "package-manager-cache": false,
@@ -456,7 +456,7 @@ echo "" >> diff-output/diff-\${environment}.md",
       },
       {
         "name": "Setup Node.js",
-        "uses": "actions/setup-node@v7.1.0",
+        "uses": "actions/setup-node@v7.2.0",
         "with": {
           "node-version": "20.0.0",
           "package-manager-cache": false,
